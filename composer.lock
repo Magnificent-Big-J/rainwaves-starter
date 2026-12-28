@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "10b0ff99328b65374fc947bc5b0c4dfb",
+    "content-hash": "e306c74dd9facd6b7a6c81838cbc486a",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -4349,26 +4349,30 @@
         },
         {
             "name": "rainwaves/scale-monitor-client",
-            "version": "v1.4.0",
+            "version": "v1.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Magnificent-Big-J/scale-monitor-client.git",
-                "reference": "ae3d88782913f9d0609c70b224bcd889abf721fd"
+                "reference": "53c3c79675b3e3133433fd2f066b254e1e2ac044"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Magnificent-Big-J/scale-monitor-client/zipball/ae3d88782913f9d0609c70b224bcd889abf721fd",
-                "reference": "ae3d88782913f9d0609c70b224bcd889abf721fd",
+                "url": "https://api.github.com/repos/Magnificent-Big-J/scale-monitor-client/zipball/53c3c79675b3e3133433fd2f066b254e1e2ac044",
+                "reference": "53c3c79675b3e3133433fd2f066b254e1e2ac044",
                 "shasum": ""
             },
             "require": {
+                "illuminate/cache": "^12.0|^13.0",
                 "illuminate/console": "^12.0|^13.0",
+                "illuminate/database": "^12.0|^13.0",
                 "illuminate/http": "^12.0|^13.0",
                 "illuminate/queue": "^12.0|^13.0",
                 "illuminate/support": "^12.0|^13.0",
-                "php": "^8.3|^8.4|^8.5"
+                "php": "^8.3"
             },
             "require-dev": {
+                "larastan/larastan": "^3.0",
+                "laravel/pint": "^1.27",
                 "league/flysystem-aws-s3-v3": "^3.0",
                 "orchestra/testbench": "^10.0 || ^11.0"
             },
@@ -4400,9 +4404,10 @@
             "description": "Laravel client for Code Scale Tech's Scale Monitor: signed heartbeat/error/failed-job/deployment/metric/custom-event telemetry, a deep-health endpoint with pluggable checks, and an exception-handler hook. Fails open by design.",
             "support": {
                 "issues": "https://github.com/Magnificent-Big-J/scale-monitor-client/issues",
-                "source": "https://github.com/Magnificent-Big-J/scale-monitor-client/tree/v1.4.0"
+                "source": "https://github.com/Magnificent-Big-J/scale-monitor-client/tree/v1.5.1"
             },
-            "time": "2026-10-15T20:56:10+00:00"
+            "time": "2026-12-28T09:40:09+00:00",
+            "published-time": "2026-12-28T09:40:22+00:00"
         },
         {
             "name": "ralouphie/getallheaders",
@@ -10577,12 +10582,12 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.3"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.6.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.11.0"
 }
