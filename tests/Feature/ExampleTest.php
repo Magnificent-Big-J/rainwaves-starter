@@ -12,6 +12,10 @@ class ExampleTest extends TestCase
      */
     public function test_the_application_returns_a_successful_response(): void
     {
+        // The backend CI job does not build front-end assets, so there is no
+        // Vite manifest; this test is about the route, not the bundle.
+        $this->withoutVite();
+
         $response = $this->get('/');
 
         $response->assertStatus(200);
