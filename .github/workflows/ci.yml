@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        php: ['8.3']
+        php: ['8.4']
     steps:
       - uses: actions/checkout@v4
 
@@ -67,6 +67,10 @@ jobs:
         run: npm run format:check
 
       - name: Vitest
+        # laravel-vite-plugin refuses to start its dev server when CI=true;
+        # Vitest loads it through vite.config, so bypass that check here.
+        env:
+          LARAVEL_BYPASS_ENV_CHECK: '1'
         run: npm run test:unit
 
       - name: Build
@@ -87,7 +91,7 @@ jobs:
       - name: Setup PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.3'
+          php-version: '8.4'
           extensions: mbstring, pdo, pdo_sqlite, redis, gd, curl, dom, fileinfo
           coverage: none
 
